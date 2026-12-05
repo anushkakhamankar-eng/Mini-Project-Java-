@@ -1,0 +1,14 @@
+===== STUDENT REPORT CARD =====
+
+Name: Anushka Khamankar
+Roll Number: 125
+
+Total Marks: 442.0 / 500
+Percentage: 88.4%
+Grade: A
+CGPA: 9.0
+Rank: 1
+Result: PASS
+
+--------------------------
+
